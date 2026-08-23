@@ -1,0 +1,1823 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "c_bewitchment"
+	group: "244F516C4853FD2F"
+	icon: "enchanted:broom"
+	id: "32706AAC8420562C"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			description: [""]
+			id: "5B558DB5BB091F2C"
+			rewards: [{
+				id: "75088B7167B9EB65"
+				type: "xp"
+				xp: 3
+			}]
+			subtitle: "Brujería, Magia y más"			tasks: [
+				{
+					id: "705D52A6E5A9E57E"
+					item: {
+						Count: 1
+						id: "patchouli:guide_book"
+						tag: {
+							"patchouli:book": "enchanted:herbology"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "143CA94353FC1979"
+					item: {
+						Count: 1
+						id: "patchouli:guide_book"
+						tag: {
+							"patchouli:book": "enchanted:getting_started"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "482D0EF651A5CED7"
+					item: {
+						Count: 1
+						id: "patchouli:guide_book"
+						tag: {
+							"patchouli:book": "enchanted:brewing"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "4503454C1E2F382B"
+					item: {
+						Count: 1
+						id: "patchouli:guide_book"
+						tag: {
+							"patchouli:book": "enchanted:extraction"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "422CE04F182B4F71"
+					item: {
+						Count: 1
+						id: "patchouli:guide_book"
+						tag: {
+							"patchouli:book": "enchanted:circle_magic"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "Los Primeros Pasos de la Bruja"			x: -0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5B558DB5BB091F2C"]
+			description: ["&7TODAS Semillas pueden obtenerse al romper Hierba con una Azada."]			icon: "enchanted:blood_poppy"
+			id: "7B9DEDD5472F5240"
+			rewards: [{
+				id: "651575BAA35093B3"
+				type: "xp"
+				xp: 3
+			}]
+			subtitle: "Herbalismo - mutar y mezclarlos es una característica central de Encantado:Brujería"			tasks: [{
+				id: "589BBF09A4FADEE1"
+				type: "checkmark"
+			}]
+			title: "Flores"			x: -6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7B9DEDD5472F5240"]
+			id: "7953668FC30DDF15"
+			rewards: [
+				{
+					count: 12
+					id: "3C99B9851A5D7B00"
+					item: "enchanted:mutandis"
+					type: "item"
+				}
+				{
+					id: "7A47AC8EFE3939AA"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "Mutandis es un mutágeno usado para mutar plantas en otras especies que no podrías obtener normalmente. Usando esto en una planta pequeño, como hierba, plantones y flores, lo mutará en otro."			tasks: [{
+				id: "044A383CDD4FD1C4"
+				item: "enchanted:mutandis"
+				type: "item"
+			}]
+			x: -10.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7953668FC30DDF15"]
+			id: "47188F51BCACC1BF"
+			rewards: [
+				{
+					count: 8
+					id: "4761ACD37FD5619A"
+					item: "enchanted:mutandis_extremis"
+					type: "item"
+				}
+				{
+					id: "7C6C537832926494"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4388E45CAD017CA8"
+					item: "enchanted:alder_sapling"
+					type: "item"
+				}
+				{
+					id: "262720F48F37D6C7"
+					item: "enchanted:hawthorn_sapling"
+					type: "item"
+				}
+				{
+					id: "1764C9066249E363"
+					item: "enchanted:rowan_sapling"
+					type: "item"
+				}
+			]
+			subtitle: "Mutandis Extremis, una forma mejorada de mutandis, es capaz de mutar plantas de múltiples etapas tales como Cactus, Caña de Azúcar y Trigo. Además, puede realizar todo lo que mutandis normal puede hacer."			tasks: [{
+				id: "49A421C71F872205"
+				item: "enchanted:mutandis_extremis"
+				type: "item"
+			}]
+			x: -10.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["7953668FC30DDF15"]
+			description: [
+				"&7Se cree que este árbol es un portador de desgracia y un repelente de negatividad."				""
+				"Adquisición:"				"Mutado de plantas pequeñas"			]
+			id: "3B5BECDABF168BA6"
+			rewards: [{
+				id: "267B3A1953B6F86A"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "Los árboles de aliso, del género Alnus, son árboles monoicos distribuidos por la zona de temperatura del Norte, y se cree que sangran al ser cortados, ya que la madera blanca puede volverse roja."			tasks: [{
+				id: "42D9A73AF29CFC74"
+				item: "enchanted:alder_sapling"
+				type: "item"
+			}]
+			title: "El Árbol de Aliso"			x: -13.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7953668FC30DDF15"]
+			description: [
+				"&7Debe cosecharse con tijeras para evitar la destrucción"				""
+				"Adquisición:"				"Mutado de pequeños plantas."			]
+			id: "0B7A3A692D34298F"
+			rewards: [{
+				id: "04AFD5AFEB442FFC"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "El Musgo de Ascuas del género Takakia es una planta que posee un mecanismo de defensa muy peculiar y único, el cual explota en fuego ante el más leve toque de perturbación."			tasks: [{
+				id: "7997B1FBC590913C"
+				item: "enchanted:ember_moss"
+				type: "item"
+			}]
+			x: -13.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["7953668FC30DDF15"]
+			description: [
+				"Adquisición:"				"Mutado de pequeños plantas."			]
+			id: "78088E0E6C70AB0D"
+			rewards: [
+				{
+					id: "490A0818EFBE147B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "50819114BE76C118"
+					item: "minecraft:torchflower_seeds"
+					type: "item"
+				}
+			]
+			subtitle: "Esta maleza mágica que emite un brillo a su alrededor, actuando como una antorcha, puede"			tasks: [{
+				id: "78F618CF09E921D4"
+				item: "enchanted:glint_weed"
+				type: "item"
+			}]
+			x: -13.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["7953668FC30DDF15"]
+			description: [
+				"&7Además de los usos herbales, el espino blanco es conocido por ser un material efectivo para derrotar a los vampiros."				""
+				"Adquisición:"				"Mutado de pequeños plantas."			]
+			id: "64CE422A3FB3E4C7"
+			rewards: [
+				{
+					id: "6DFA2EA4ED2A59F1"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4343D3D6EBD86CFB"
+					item: "artifacts:vampiric_glove"
+					type: "item"
+				}
+			]
+			subtitle: "Esta especie de crataegus, comúnmente conocida como Espino Blanco, es nativa del hemisferio norte y es conocida como un árbol de pureza."			tasks: [{
+				id: "6C823A185E0710F4"
+				item: "enchanted:hawthorn_sapling"
+				type: "item"
+			}]
+			title: "El Árbol de Espino"			x: -13.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["7953668FC30DDF15"]
+			description: [
+				"&7La afinidad mágica del Rowán rara vez es igualada por otros árboles, y se cree que otorga protección contra seres malévolos."				""
+				"Adquisición:"				"Mutado de pequeños plantas."			]
+			id: "24F9EC15BD6C2AFC"
+			rewards: [{
+				id: "0F5F948040B79AD9"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "El rowan, o montaña-ceniza, un árbol caducifolio pequeño nativo del hemisferio norte, posee muchos usos en la brujería y el ocultismo."			tasks: [{
+				id: "45CEC951C13EA80B"
+				item: "enchanted:rowan_sapling"
+				type: "item"
+			}]
+			title: "El Árbol de Rowan"			x: -12.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7953668FC30DDF15"]
+			description: [
+				"&7Debe recolectarse con tijeras para que permanezca intacto"				""
+				"Adquisición:"				"Mutado de pequeños plantas."			]
+			id: "15688C158805AD1F"
+			rewards: [{
+				id: "0121EB9F9DFFA03D"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "Una planta floral epífita, similar a un musgo o liquen, encontrado creciendo en árboles en climas tropicales o subtropicales. El Musgo Español a menudo se utiliza en la creación de Muñecos."			tasks: [{
+				id: "1E960FCE2F8D4248"
+				item: "enchanted:spanish_moss"
+				type: "item"
+			}]
+			x: -12.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7B9DEDD5472F5240"]
+			description: [
+				"&7El follaje y Bayas de esto planta son conocidos por ser extremadamente tóxicos para los humanos y deben ser manejados con cuidado."				""
+				"Adquisición:"				"&7Se sabe que es dejado por Hierba Alta."			]
+			id: "407EE1D1BD1B2BB0"
+			rewards: [{
+				id: "4F252258F105F64D"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "Atropa Belladona, también conocida como la belladona mortal, es un miembro venenoso de la familia Solanaceae."			tasks: [{
+				id: "6DA16BB9D8B57784"
+				item: "enchanted:belladonna_flower"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7B9DEDD5472F5240"]
+			description: [
+				"&7 Un uso menos conocido de esta planta es servir como un fuerte repelente para seres vampíricos."				""
+				"Adquisición:"				"&7Se sabe que es dejado por Hierba Alta."			]
+			id: "462D241038E5C828"
+			rewards: [{
+				id: "1C8FEC7C8613E71C"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "Ajo, una especie de planta bulbosa con flores del género Allium, es conocido por su uso como condimento en innumerables cocinas."			tasks: [{
+				id: "68C253ADEA629309"
+				item: "enchanted:garlic"
+				type: "item"
+			}]
+			x: -6.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7B9DEDD5472F5240"]
+			description: [
+				"&7Los gritos de esto planta pueden causar lesiones o la muerte. Lleva Orejas de Conejo y cosecha de noche para reducir el riesgo."				""
+				"Adquisición:"				"&7Se sabe que es dejado por Hierba Alta."			]
+			id: "5586FE7D31809086"
+			rewards: [{
+				id: "2615CE3766884E80"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "Las Mandrágoras son un grupo de plantas herbáceas perennes con largas raíces con forma de chirivía. Detestarás los gritos."			tasks: [{
+				id: "64AE42BE4D6BEE60"
+				item: "enchanted:mandrake_root"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7B9DEDD5472F5240"]
+			description: [
+				"&7Su Resina se utiliza para la purificación, disipando la ira o calmando la tensión."				""
+				"Adquisición:"				"&7Se sabe que es dejado por Hierba Alta."			]
+			id: "682938FA8F7A0F93"
+			rewards: [{
+				id: "2791D3D69C5E9FBA"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "Campana de Nieve, o Styrax, es un género"			tasks: [{
+				id: "0706E7704BF50B87"
+				item: "enchanted:icy_needle"
+				type: "item"
+			}]
+			x: -6.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7B9DEDD5472F5240"]
+			description: [
+				"&7El consumo de esta planta saciará el Hambre, pero dejará tu estómago vacío."				""
+				"Adquisición:"				"&7Se sabe que es dejado por Hierba Alta."			]
+			id: "01DD5096739C4677"
+			rewards: [{
+				id: "0C64C246B42D98ED"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "Esta subespecie de la Alcachofa Común solo crece en agua quieta. A diferencia de su prima verde, no se considera comestible."			tasks: [{
+				id: "2B10D99EA849646E"
+				item: "enchanted:water_artichoke"
+				type: "item"
+			}]
+			x: -5.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7B9DEDD5472F5240"]
+			description: [
+				"&7Las raíces de Aconitum contienen una cantidad sustancial de aconitina, una potente neurotoxina y cardiotoxina."				""
+				"Adquisición:"				"&7Se sabe que es dejado por Hierba Alta."			]
+			id: "7BEE0527AEE2AC44"
+			rewards: [{
+				id: "7A923952D05BFF85"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "Aconitum, nombre común de Aconitum, se refiere a muchas plantas con flores nativas de las áreas montañosas del hemisferio norte."			tasks: [{
+				id: "29BEC42688BEC47B"
+				item: "enchanted:wolfsbane_flower"
+				type: "item"
+			}]
+			x: -8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5B558DB5BB091F2C"]
+			description: [
+				"&7El Altar es un dispositivo esencial utilizado por Brujas y Hechiceros para recolectar Energía Mágica desde la naturaleza a"				""
+				"&7Un Altar puede ser mejorado colocando Objetos específicos arriba de él; estos se detallarán más tarde."				""
+				"&7 Consulta Extracción para saber más acerca de Materiales necesarios para crear un Altar."			]
+			id: "7B3281DC9A740D84"
+			rewards: [{
+				id: "073DDE52E4A9D5DE"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				count: 6L
+				id: "7FEA63764EB1F799"
+				item: "enchanted:altar"
+				type: "item"
+			}]
+			title: "Altares"			x: -0.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["7B3281DC9A740D84"]
+			description: [
+				"&7Un cáliz puede colocarse en el altar para aumentar la capacidad de poder."				""
+				"Cáliz: +1x Capacidad de Poder"				""
+				"Cáliz Sólido: +2x Capacidad de Poder"				""
+				"&7Un cáliz puede llenarse usando Sopa Redstone sobre él."			]
+			id: "0321B60943223211"
+			rewards: [{
+				id: "681EE296AF031D85"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "4FF38B5E9654BF32"
+				item: "enchanted:chalice"
+				type: "item"
+			}]
+			title: "Mejoras de Cáliz"			x: -0.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["7B3281DC9A740D84"]
+			description: [
+				"&7Calaveras son capaces de potenciar ambos la capacidad y la tasa de recarga de un Altar, con efectividad variable."				""
+				"Esqueleto: +1x Poder Capacidad y +1x Tasa de Recarga"				""
+				"Wither: +2x Capacidad de Poder y +2x Tasa de Recarga"				""
+				"Jugador: +2.5 Capacidad de Poder y +3x Tasa de Recarga"			]
+			icon: "minecraft:skeleton_skull"
+			id: "5F98B1EBB30C263F"
+			rewards: [{
+				id: "72F0E85DBF75C4A1"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "39B70BDA8BF4A464"
+				item: "minecraft:skeleton_skull"
+				title: "Cualquiera #c:calaveras"				type: "item"
+			}]
+			title: "Mejoras de Cráneo"			x: 1.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["7B3281DC9A740D84"]
+			description: [
+				"&7Una mejora de la categoría de antorchas puede colocarse en un Altar, los beneficios de cada mejora en esta Categoría son los siguientes:"				""
+				"Antorcha: +0.5x Tasa de Recarga"				""
+				"Vela: +1x Tasa de Recarga"				""
+				"Candelabro: +2x Tasa de Recarga"			]
+			id: "7EB2177127EDF7B9"
+			rewards: [{
+				id: "6F49BC20DEB47E9E"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "37662D05CAC46968"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "minecraft:candles"
+					}
+				}
+				title: "Cualquiera de las velas de Minecraft"				type: "item"
+			}]
+			title: "Mejoras de Antorchas"			x: -2.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["5B558DB5BB091F2C"]
+			description: ["&7Una de las habilidades esenciales para una Bruja es poder Create pociones en calderos y hervidores."]			icon: "enchanted:witch_cauldron"
+			id: "522A912346A57666"
+			rewards: [{
+				id: "285B413085A95B84"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "14084A191229D0C1"
+				title: "Fermentando"				type: "checkmark"
+			}]
+			x: 3.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["522A912346A57666"]
+			description: [
+				"&7El hervidor, similar al Caldero de la Bruja, es un tipo de aparato de fermentación usado principalmente para crear infusiones, pero puede tener otros usos."				""
+				"&7Hervidores&7 requieren poder de altar y una fuente de calor suficiente para funcionar."				""
+				"&7La falta de suficiente energía o Calor hará que un brebaje se eche a perder, y debe ser Eliminado antes de que el Hervidor sea usado de nuevo."				""
+				"&7Una poción o infusión puede crearse llenando el hervidor con agua y añadiendo los objetos correctos en el orden adecuado en el hervidor. Las pociones pueden recolectarse con botellas de cristal vacías una vez completas."			]
+			id: "03960BA1D1F04078"
+			rewards: [
+				{
+					id: "37762A2BC570B0DE"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 3
+					id: "5AC5E6FEA7A69ABA"
+					item: "enchanted:attuned_stone"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4013089B39C00FE0"
+				item: "enchanted:kettle"
+				type: "item"
+			}]
+			x: 8.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["10852CA14BB38CE4"]
+			description: [
+				"&7El Caldero de la Bruja es un caldero mejorado utilizado para crear sustancias mágicas y brebajes."				""
+				"&7La caldera debe colocarse más de una fuente de calor para hervir y puede requerir poder de Altar."				""
+				"&7Si un caldero no tiene suficiente calor o poder, el brebaje se volverá marrón y se estropeará, lo cual debe ser eliminado."			]
+			id: "23C2C4580B40658E"
+			rewards: [{
+				id: "4F344BBA299C5F70"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "249AABF1BF8F8DE7"
+				item: "enchanted:witch_cauldron"
+				type: "item"
+			}]
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["5B558DB5BB091F2C"]
+			description: ["&7Muchos recursos utilizados en el arte de la Brujería o otras prácticas mágicas requieren la extracción de propiedades mágicas o materiales de objetos aparentemente mundanos. Esta parte detalla los dos procesos principales: la recolección de vapores y la destilación."]			icon: "enchanted:distillery"
+			id: "24DE04A86FFBCD7F"
+			tasks: [{
+				id: "131341E6B2C23C76"
+				title: "Extracción"				type: "checkmark"
+			}]
+			x: 3.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["03960BA1D1F04078"]
+			description: ["&7Esta poción se puede lanzar para hacer que todos los animales cercanos se vuelvan infatuados."]			id: "6DB688073F8B6A2B"
+			rewards: [{
+				id: "20A9FE2C77E61E05"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "6C90A207AEDEC050"
+				item: "enchanted:brew_of_love"
+				type: "item"
+			}]
+			title: "El amor está en el aire"			x: 7.5d
+			y: -8.5d
+		}
+		{
+			dependencies: ["03960BA1D1F04078"]
+			description: ["&7Este brebaje se puede lanzar para hacer brotar una rama desde la tierra donde aterriza."]			id: "1CAA0EB4954DA383"
+			rewards: [{
+				id: "0F25D540D98FB94B"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "45D4DDE96537E89D"
+				item: "enchanted:brew_of_sprouting"
+				type: "item"
+			}]
+			x: 9.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["03960BA1D1F04078"]
+			description: ["&7Beber esta poción otorgará la habilidad de respirar bajo el agua por unos Minutos."]			id: "262A5DB9C87A0854"
+			rewards: [{
+				id: "5FBA15EAE0F14791"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "78A5A3E07EC69928"
+				item: "enchanted:brew_of_the_depths"
+				type: "item"
+			}]
+			x: 10.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["03960BA1D1F04078"]
+			description: [
+				"&7Este brebaje hace que el bebedor sea grotesco e irreconocible, impidiendo que los mobs cercanos se acerquen."				""
+				"&7Además, sirve como una base para la mayoría de las maldiciones."			]
+			id: "2A0DA391E309349D"
+			rewards: [{
+				id: "46DAC6E7BC307714"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "0BA623809B83AFD3"
+				item: "enchanted:brew_of_the_grotesque"
+				type: "item"
+			}]
+			title: "¿Soy feo?"			x: 10.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["03960BA1D1F04078"]
+			description: [
+				"&7Ungüento de Ascensión es un líquido que parece desafiar la gravedad. Cualquier Cosa. imbuida con él ganará la propiedad de vuelo, incluyendo a los jugadores que lo beben."				""
+				"&7Utilizado para infusión de escobas."			]
+			id: "6A61EAA567B225F7"
+			rewards: [{
+				id: "27390792CCCC7021"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "¡Eeeee!"			tasks: [{
+				id: "7FD4E337254FE263"
+				item: "enchanted:flying_ointment"
+				type: "item"
+			}]
+			x: 9.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["03960BA1D1F04078"]
+			description: [
+				"&7Aceite Casual se dice que permite a las brujas vislumbrar el futuro y, por ello, se utiliza para infundir Esferas Cristalinas."				""
+				"Consumir esto otorgará visión nocturna por un corto tiempo."			]
+			id: "7525C57B0FD6C5A6"
+			rewards: [{
+				id: "4602BF41E0ABADB3"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "6A4B9128C123B3DE"
+				item: "enchanted:happenstance_oil"
+				type: "item"
+			}]
+			x: 8.5d
+			y: -8.5d
+		}
+		{
+			dependencies: ["03960BA1D1F04078"]
+			description: [
+				"&7Ungüento Místico es una curiosa concocción que permite que un objeto dé forma a los pensamientos."				""
+				"&7Usado en una infusión de rama mística, consumir esto te debilitará."			]
+			id: "67FC67E1E5581EEE"
+			rewards: [{
+				id: "2924DE6D0CE8703B"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "5384EC55BAA94CE0"
+				item: "enchanted:mystic_unguent"
+				type: "item"
+			}]
+			x: 6.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["03960BA1D1F04078"]
+			description: [
+				"&7Sopa Redstone actúa como una fortaleza para otras infusiones y pociones, parece tener muy pocos efectos fuera de esto."				""
+				"Beber &7Sopa Redstone puede aumentar tu salud por un corto tiempo."			]
+			id: "11FA7F7B0F3EDD81"
+			rewards: [{
+				id: "44858AF6C942ABD7"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "6A475F37DA95457F"
+				item: "enchanted:redstone_soup"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["03960BA1D1F04078"]
+			description: [
+				"&7Alma del Entorno es una derivación de sopa Redstone, imbuida con la energía de la naturaleza, utilizada para infusiones humanas."				""
+				"&7Esta infusión es extremadamente tóxica y no debe ser consumida."			]
+			id: "593DAD1F132CB7E0"
+			rewards: [{
+				id: "08C70A7FF0DA97CE"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "4E12F1FB56B41EE9"
+				item: "enchanted:soul_of_the_world"
+				type: "item"
+			}]
+			x: 8.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["03960BA1D1F04078"]
+			description: [
+				"&7Espíritu de Otro Lado es otra derivación de Sopa Redstone, imbuido con las mismas propiedades que el End y sus habitantes."				""
+				"&7Esta infusión es extremadamente tóxica y no debe ser consumida."			]
+			id: "192ED68195347AC4"
+			tasks: [{
+				id: "1A33CA9CB9448720"
+				item: "enchanted:spirit_of_otherwhere"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["23C2C4580B40658E"]
+			id: "056AAAB76704C89A"
+			rewards: [
+				{
+					count: 12
+					id: "1048D2FCD3AF0559"
+					item: "enchanted:mutandis"
+					type: "item"
+				}
+				{
+					id: "0A0DC18AC813055D"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "Mutandis es un mutágeno usado para mutar plantas en otras especies que no podrías obtener normalmente. Usando esto en una planta pequeño, como hierba, plantones y flores, lo mutará en otro."			tasks: [{
+				id: "04FBF755F0AB3D0F"
+				item: "enchanted:mutandis"
+				type: "item"
+			}]
+			title: "Mutandis 2"			x: 8.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["056AAAB76704C89A"]
+			id: "080718302F9FE88D"
+			rewards: [
+				{
+					count: 8
+					id: "6BAA0E054F7A5443"
+					item: "enchanted:mutandis_extremis"
+					type: "item"
+				}
+				{
+					id: "7D22A8BD306D86E5"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "Mutandis Extremis, una forma mejorada de mutandis, es capaz de mutar plantas de múltiples etapas tales como Cactus, Caña de Azúcar y Trigo. Además, puede realizar todo lo que mutandis normal puede hacer."			tasks: [{
+				id: "747AE4CB3B4A79BE"
+				item: "enchanted:mutandis_extremis"
+				type: "item"
+			}]
+			title: "Mutandis Extremis 2"			x: 7.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["522A912346A57666"]
+			description: [
+				"&7Usar Pasta de Ungüento en un caldero regular para convertirlo en un Caldero de la Bruja."				""
+				"&7Un brebaje puede crearse llenando el caldero con Agua y añadiendo los Objetos correctos en el orden adecuado en el caldero."			]
+			id: "10852CA14BB38CE4"
+			rewards: [{
+				id: "714E366F60FE7A04"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "No tinte blanco"			tasks: [{
+				id: "5BCFD9BF955B698F"
+				item: "enchanted:anointing_paste"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.3d
+		}
+		{
+			dependencies: ["23C2C4580B40658E"]
+			description: [
+				"&7Otro uso para un Caldero de la Bruja es hervir comida para cocinarla sin requerir combustible. Esto es un método efectivo de Cocinando y funciona con la mayoría de la comida."				""
+				"&7Actualmente solo funciona con comida base."			]
+			id: "1A3DC0166A287963"
+			rewards: [{
+				id: "37DCE109337A400C"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				icon: "minecraft:beef"
+				id: "51CFAD0DB46C23C2"
+				item: "minecraft:beef"
+				type: "item"
+			}]
+			title: "Comida hirviendo"			x: 9.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["23C2C4580B40658E"]
+			description: ["&7Gota de Suerte es un líquido que mejora la suerte de cualquiera que lo beba, y puede ser usado en ritos o en la creación de objetos mágicos. Sus usos principales son en pociones."]			id: "017FC45D6B891C91"
+			rewards: [
+				{
+					id: "5647B73FE03C86E7"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "5DB16C82CF209E3B"
+					item: "things:luck_of_the_irish"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "30969EFEFCE859C3"
+				item: "enchanted:drop_of_luck"
+				type: "item"
+			}]
+			x: 9.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["23C2C4580B40658E"]
+			description: ["&7El Glifo Dorado se utiliza para crear el Glifo Corazón de un Círculo de Magia, el cual debe activarse con un clic derecho. Ningún ritual funcionará sin un glifo corazón."]			id: "13423182590A5B84"
+			rewards: [{
+				id: "661D441624FDB75D"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "3D50369B255B5A1E"
+				item: {
+					Count: 1
+					id: "enchanted:golden_chalk"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["23C2C4580B40658E"]
+			description: [
+				"&7Glifo Infernal, o también llamado Glifo Nether, es un glifo rojo profundo que parece estar ardiendo."				""
+				"&7Glifo Infernal se utiliza para la mayoría de los ritos que involucran a El Inframundo, seres demoníacos o terribles."				""
+				"Debe ser creado en un Caldero."			]
+			id: "40B9DEF0584606C4"
+			rewards: [
+				{
+					id: "65F33494EF2BEF00"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "0A6DEA348D5C4C1E"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6BFAB73EAA7916C4"
+				item: {
+					Count: 1
+					id: "enchanted:nether_chalk"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["23C2C4580B40658E"]
+			description: [
+				"&7Aunque sean costosas, las Verrugas del Nether pueden sintetizarse en un Caldero en caso de que la Bruja no pueda encontrar ninguna por medios normal."				""
+				"&7Se recomienda no hacer esto, ya que es ambos costoso y ineficaz."			]
+			id: "43A1C4B1FF991ADE"
+			rewards: [{
+				id: "108B806C59E0F2E8"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "7313940081164A8C"
+				item: "minecraft:nether_wart"
+				type: "item"
+			}]
+			title: "Varita de Nether"			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["23C2C4580B40658E"]
+			description: ["&7Glifo de Otro Lado es un rico glifo morado, típicamente usado para ritos que involucran teletransportación/transposición, reubicación o el Fin del tiempo(Fin)."]			id: "1B8AC63851FE70A2"
+			rewards: [{
+				id: "3977C7C7C9DF4FBD"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "773FCD0ABF116B34"
+				item: {
+					Count: 1
+					id: "enchanted:otherwhere_chalk"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 7.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["24DE04A86FFBCD7F"]
+			description: ["&7Esta sección detalla la Bruja Cocina y sus subproductos utilizados para propósitos mágicos."]			icon: "enchanted:fume_funnel"
+			id: "156FC17E34F3328E"
+			rewards: [
+				{
+					id: "1E976AC4DDDC03B5"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1AAD83C9E1F28DFA"
+					item: "minecraft:iron_block"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "175F9E502A4298B2"
+				title: "Recolección de Humos"				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["156FC17E34F3328E"]
+			description: [
+				"&7El Horno de la Bruja es un horno modificado utilizado para recolectar subproductos en una Jarra de Arcilla. A diferencia de un horno, esta Cocina no puede procesar minerales."				""
+				"&7Embudo de Humos y embudos de humo filtrados pueden colocarse en cada lado para aumentar el rendimiento de subproductos."			]
+			id: "50C40DFDA5D0FDFF"
+			rewards: [
+				{
+					count: 12
+					id: "1D424EA0AB1EBC99"
+					item: "enchanted:clay_jar"
+					type: "item"
+				}
+				{
+					id: "78F77CAA96D87D1E"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "¿Olvidé desactivar la cocina?"			tasks: [{
+				id: "13DF225D60A7006B"
+				item: "enchanted:witch_oven"
+				type: "item"
+			}]
+			x: 8.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["50C40DFDA5D0FDFF"]
+			description: ["&7El abedul es un árbol de sanador y protección. Debido a su apariencia plateada, este árbol a veces es llamado la \"Dama Blanca de los Bosques\" y está asociado con la Diosa Brigid."]			id: "1BFA28FC4984B705"
+			rewards: [{
+				id: "2BDC5522410F081B"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "5DB38E2306E53D47"
+				item: "enchanted:breath_of_the_goddess"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["50C40DFDA5D0FDFF"]
+			description: [
+				"&7El Dios Cornudo, a veces llamado El Rey Roble, es una deidad Wicca basada en Cernunnos, simbolizando sabiduría, juventud y fuerza."				""
+				"&7Los humos producidos por los robles se dice que son el aliento del Dios Cornudo, Estando en el Inv. algunas de las Propiedades asociadas con él."			]
+			id: "2BB14A1E75713B7F"
+			rewards: [{
+				id: "5D4CE1B9DD9FE507"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "6C750EBCD887ED78"
+				item: "enchanted:exhale_of_the_horned_one"
+				type: "item"
+			}]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["50C40DFDA5D0FDFF"]
+			description: [
+				"&7Dióxido de azufre, referido como Humos Malos, es un gas incoloro con un olor muy penetrante."				""
+				"&7Puede ser tóxico en altas concentraciones; las brujas deben evitar abrir el tarro."			]
+			id: "2CF066B6BB9E8EEB"
+			rewards: [{
+				id: "03BD574E4183C663"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "¿Es ese tu aliento?"			tasks: [{
+				id: "054F0876F774FD49"
+				item: "enchanted:foul_fume"
+				type: "item"
+			}]
+			x: 9.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["50C40DFDA5D0FDFF"]
+			description: [
+				"&7En el folclore celta, los Árboles de Abeto están asociados con el nacimiento del niño divino y son, por lo tanto, un símbolo de renacimiento, un Tema Común dentro de la mitología de los árboles."				""
+				"&7No obstante, sirven como buena leña."			]
+			id: "08F4ECBF7A7821E6"
+			rewards: [
+				{
+					id: "5AD681888CC2EDB7"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "70CBE50BF3A407A8"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5FC5BE1D63B51037"
+				item: "enchanted:hint_of_rebirth"
+				type: "item"
+			}]
+			x: 9.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["50C40DFDA5D0FDFF"]
+			description: [
+				"&7Hawthorn puede utilizarse para recolectar un poderoso agente purificador llamado Olor de Pureza, el cual se emplea en la creación de cualquier sustancia pura."				""
+				"&7Este Árbol es sagrado para las Diosas Aine y Brigid."			]
+			id: "0E6DF5CEDADDB050"
+			rewards: [{
+				id: "22B5EAC404F96C8A"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "769417EA15359519"
+				item: "enchanted:odour_of_purity"
+				type: "item"
+			}]
+			x: 9.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["50C40DFDA5D0FDFF"]
+			description: [
+				"&7El altamente sagrado Árbol de Alder, que simboliza la naturaleza misma, parece sangrar cuando se corta y trae desgracia a todos. Se cree que el árbol contiene las almas de algunos ancestros."				""
+				"&7Los vapores producidos desde la quema pueden ser recolectados, manteniendo este efecto."			]
+			id: "007B5E4FE8428B09"
+			rewards: [{
+				id: "241C0B82A4B84F84"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "123FA8F41BFB1A47"
+				item: "enchanted:reek_of_misfortune"
+				type: "item"
+			}]
+			x: 8.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["50C40DFDA5D0FDFF"]
+			description: [
+				"&7La Mágica Capacidad de un Árbol de Rowan es rara vez igualada, y por ello puede ser una potente fuente de energía."				""
+				"&7Olor a Magia es una energía mágica condensada que se cree que proporciona cierta protección contra seres malévolos."			]
+			id: "58A247BFBAB9DC76"
+			rewards: [{
+				id: "75C09BAF0E4E13DE"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "5043E1409551C194"
+				item: "enchanted:whiff_of_magic"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["24DE04A86FFBCD7F"]
+			description: ["&7La Destilería y las formas en que puede ser utilizada para crear sustancias mágicas se detallan en esta sección."]			id: "392DD827C1A89426"
+			rewards: [
+				{
+					id: "64613FCF91E58238"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 12
+					id: "4DEB29809A3DFC84"
+					item: "enchanted:clay_jar"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1D1065A5D6DD8FAC"
+				item: "enchanted:distillery"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["392DD827C1A89426"]
+			id: "036FCBF7425889C1"
+			rewards: [{
+				id: "2C727F43CD858D59"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "316ADD3E4ED6D6C9"
+				item: "enchanted:demonic_blood"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["392DD827C1A89426"]
+			id: "09BF6E4F6D1A3B5E"
+			rewards: [{
+				id: "56861B8DD6BC8793"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "6905834A08C7A8DE"
+				item: "enchanted:diamond_vapour"
+				type: "item"
+			}]
+			x: 5.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["392DD827C1A89426"]
+			id: "2F6AB0640E4CD002"
+			rewards: [{
+				id: "23024B5009A91617"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "7E875F7610179987"
+				item: "enchanted:ender_dew"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["392DD827C1A89426"]
+			description: [
+				"&7Dióxido de azufre, referido como Humos Malos, es un gas incoloro con un olor muy penetrante."				""
+				"&7Puede ser tóxico en altas concentraciones; las brujas deben evitar abrir el tarro."			]
+			id: "297896F8CC866077"
+			rewards: [
+				{
+					id: "4A22FCB1A0775A9E"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "16930BEC0B8B24E4"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "¿Es ese tu aliento?"			tasks: [{
+				id: "63D30E6C5F7A6DE0"
+				item: "enchanted:foul_fume"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["392DD827C1A89426"]
+			description: ["&7Si bien minar Polvo de Piedra Luminosa sigue siendo un método efectivo, también puedes crearlo con la Destilería."]			id: "19C640D645BCCFF5"
+			rewards: [{
+				id: "6E496702CC1E0EC7"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "75233B0D3FC4AE85"
+				item: "minecraft:glowstone_dust"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["392DD827C1A89426"]
+			id: "1A845919E54304AB"
+			rewards: [{
+				id: "105DA9C20FFB6A5F"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "282314E2915BB903"
+				item: "enchanted:gypsum"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["392DD827C1A89426"]
+			description: [
+				"&7Hawthorn puede utilizarse para recolectar un poderoso agente purificador llamado Olor de Pureza, el cual se emplea en la creación de cualquier sustancia pura."				""
+				"&7Este Árbol es sagrado para las Diosas Aine y Brigid."			]
+			id: "7C9053AAA7862F35"
+			rewards: [{
+				id: "245EC48693887513"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "696CB80D91260773"
+				item: "enchanted:odour_of_purity"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["392DD827C1A89426"]
+			id: "2257E0A4E1C8AC7B"
+			rewards: [{
+				id: "4D040AFE80F9227C"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "391D63D35FE88B49"
+				item: "enchanted:oil_of_vitriol"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["392DD827C1A89426"]
+			description: [
+				"&7El altamente sagrado Árbol de Alder, que simboliza la naturaleza misma, parece sangrar cuando se corta y trae desgracia a todos. Se cree que el árbol contiene las almas de algunos ancestros."				""
+				"&7Los vapores producidos desde la quema pueden ser recolectados, manteniendo este efecto."			]
+			id: "7C4046654A263CE3"
+			rewards: [
+				{
+					id: "244F258BF1C3A039"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "6AB7F7FACE672667"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "093C614C5C7EE372"
+				item: "enchanted:reek_of_misfortune"
+				type: "item"
+			}]
+			x: 5.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["392DD827C1A89426"]
+			id: "1277E8AD25A2DA0E"
+			rewards: [{
+				id: "76642400050CA0B5"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "576FE4C3FEBF0618"
+				item: "enchanted:refined_evil"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["392DD827C1A89426"]
+			id: "5F163AF0E7E7E28A"
+			rewards: [{
+				id: "1720556DFAEB61EA"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "0FAAFD6C1D682F73"
+				item: "minecraft:slime_ball"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["392DD827C1A89426"]
+			id: "6049A73E67B739DB"
+			rewards: [{
+				id: "36171ABC286461BF"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "11EFE26C7F76D1BA"
+				item: "enchanted:tear_of_the_goddess"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["392DD827C1A89426"]
+			description: [
+				"&7La Mágica Capacidad de un Árbol de Rowan es rara vez igualada, y por ello puede ser una potente fuente de energía."				""
+				"&7Olor a Magia es una energía mágica condensada que se cree que proporciona cierta protección contra seres malévolos."			]
+			id: "40DD1AFB0E6B8DB0"
+			rewards: [
+				{
+					id: "0E7AB31FEDA1EED3"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "314259AFABF09695"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "3C5A0898FA9785E8"
+				item: "enchanted:whiff_of_magic"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["3B45C160EDC3E1D7"]
+			description: ["&7Esta sección detalla el proceso utilizado para realizar un rito de Magia del Círculo."]			icon: {
+				Count: 1
+				id: "enchanted:golden_chalk"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "75E4EA90D9D93054"
+			rewards: [{
+				id: "77FB3A57F8CC7B96"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "2D7A3CAB9E56A3A2"
+				type: "checkmark"
+			}]
+			title: "Realizando Ritos"			x: -4.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["5B558DB5BB091F2C"]
+			description: ["&7Magia del Círculo es la práctica de utilizar Círculos de Glifo o otros Materiales en combinación con objetos foco para recolectar Energía Mágica del entorno y lograr el efecto deseado."]			icon: {
+				Count: 1
+				id: "enchanted:circle_talisman"
+				tag: {
+					circle_magic_shape_map: {
+						"enchanted:large_circle": "enchanted:otherwhere_chalk"
+					}
+				}
+			}
+			id: "3B45C160EDC3E1D7"
+			rewards: [{
+				id: "5C27158D9EC63B76"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					id: "7D0EA479EF342453"
+					item: {
+						Count: 1
+						id: "enchanted:golden_chalk"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "50EA884405F9A7DF"
+					item: {
+						Count: 1
+						id: "enchanted:ritual_chalk"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Magia del Círculo"			x: -2.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["75E4EA90D9D93054"]
+			description: [
+				"&7Para realizar un rito, los correctos círculos de glifo deben construirse primero. Los ritos pueden usar tres tipos de glifo; ritual, infernal y de otro lugar, los cuales se colocan alrededor de un glifo de corazón dibujado con glifo dorado."				""
+				"&7Cada rito necesita una cantidad adecuada de poder desde un altar y objetos focales."			]
+			icon: {
+				Count: 1
+				id: "enchanted:ritual_chalk"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "4596FE789462F045"
+			rewards: [{
+				id: "0A8E7E5A04B82196"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "25CE06FD5EF7B9BD"
+				title: "Realizando un Rito"				type: "checkmark"
+			}]
+			x: -7.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["4596FE789462F045"]
+			description: ["&7Esta sección detalla rituales destinados a vincular un efecto mágico o propiedad a un objeto.&7"]			icon: "minecraft:chain"
+			id: "307C0DD2A98811B5"
+			rewards: [{
+				id: "57E4C1C551F34E95"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "28377B55EA61C219"
+				title: "Ritos de Vinculación"				type: "checkmark"
+			}]
+			x: -9.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["307C0DD2A98811B5"]
+			description: ["&7Usa este rito para vincular un familiar a ti mismo, lo cual puede otorgar bonificaciones a las brujas."]			icon: {
+				Count: 1
+				id: "enchanted:arthana"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "401928D63E6BD7DB"
+			tasks: [{
+				id: "73302424688C8C1E"
+				type: "checkmark"
+			}]
+			title: "Ritual Familiar"			x: -8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["307C0DD2A98811B5"]
+			description: ["&7Este Rito de Atadura se utiliza para atar círculos de glifo de la configuración correcta a un Talismán Círculo. Estos círculos se pueden colocar en otra ubicación usando el talismán, y el círculo atado es liberado en el entorno."]			icon: "enchanted:circle_talisman"
+			id: "0C06A9C24B21904F"
+			rewards: [{
+				id: "6795044522B666F0"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "41DFD5955F637C83"
+				title: "Ritual del Talismán"				type: "checkmark"
+			}]
+			x: -10.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4596FE789462F045"]
+			description: ["&7Usando magias para alimentar un objeto imbuido se conoce como Cargando. Esto funciona en jugadores, criaturas y objetos inanimados."]			icon: "enchanted:attuned_stone"
+			id: "41D1D201D61A0913"
+			rewards: [{
+				id: "5676307D3B743E1D"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "773D34772AD1F014"
+				title: "Ritos Cargando"				type: "checkmark"
+			}]
+			x: -9.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["41D1D201D61A0913"]
+			description: ["&7Reúne Poder para imbuir una Piedra Sintonizada con Energía Mágica. Esta piedra puede usarse para diversos propósitos, como sustituir un Altar o crear objetos mágicos."]			id: "07F0EF02D2614E5D"
+			rewards: [
+				{
+					id: "1D6AF98A29A3C060"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 5
+					id: "15BFC703BB5250ED"
+					item: "enchanted:attuned_stone"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7B4636800B47B00D"
+				item: "enchanted:attuned_stone_charged"
+				type: "item"
+			}]
+			x: -11.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["4596FE789462F045"]
+			description: ["&7Los ritos de criaturas se utilizan para cambiar o limitar el comportamiento de las criaturas afectadas por el círculo. Los ritos de este tipo a menudo pueden usarse para amparamiento."]			icon: "minecraft:bat_spawn_egg"
+			id: "1597CAC3E8A7377E"
+			rewards: [{
+				id: "2C27ACBAC366747D"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "Presentando la criatura"			tasks: [{
+				id: "37FB522891AF016D"
+				title: "Ritos de Criatura"				type: "checkmark"
+			}]
+			x: -9.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["1597CAC3E8A7377E"]
+			description: [
+				"&7Evita que los monstruos abandonen el círculo."				""
+				"&7Aunque efectos, esto Barrera ciertamente no es impenetrable. Las Gracias Terribles o la Teletransportación pueden hacer que un monstruo escape."			]
+			icon: "minecraft:iron_bars"
+			id: "30FE56434A7AFF73"
+			tasks: [{
+				id: "64728E32408D18C9"
+				title: "Prisión"				type: "checkmark"
+			}]
+			x: -11.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["1597CAC3E8A7377E"]
+			description: [
+				"Invoca una cúpula impenetrable que solo puede ser atravesada por jugadores en sigilo."				""
+				"Disponibles en diferentes tamaños."			]
+			icon: {
+				Count: 1
+				id: "paladins:iron_kite_shield"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "45A7D8038588E461"
+			tasks: [{
+				id: "1F838F16FED0BA1F"
+				title: "Protección"				type: "checkmark"
+			}]
+			x: -11.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["1597CAC3E8A7377E"]
+			description: [
+				"&7Impedir que los monstruos entren al Círculo."				""
+				"&7Aunque es efectiva, esta Barrera ciertamente no es impenetrable. Las Altas Velocidades pueden hacer que un monstruo rebote dentro del Círculo."			]
+			icon: "minecraft:feather"
+			id: "379078E43DD9DFE3"
+			rewards: [{
+				id: "38D77EEC8610CB9D"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "1EEB48E2483538FE"
+				title: "Santidad"				type: "checkmark"
+			}]
+			x: -10.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["4596FE789462F045"]
+			description: ["&7Maldiciones son una forma maliciosa de Magia del Círculo destinada a causar daño a una persona específica más de un período prolongado de tiempo."]			icon: "endrem:cursed_eye"
+			id: "51E951EE8CE87653"
+			rewards: [{
+				id: "0F2F068E7610B72B"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "061A84CE3F8F91EE"
+				title: "Maldiciones"				type: "checkmark"
+			}]
+			x: -7.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["51E951EE8CE87653"]
+			description: ["&7Maldiciones en su núcleo son iguales a cualquier otra Magia del Círculo, sin embargo, el nivel de la maldición es aumentado por la habilidad del lanzador. Las Brujas y Warlokcs con un familiar gato o aquellos que realizan el rito con un aquelarre serán más hábiles para maldecir a otros."]			icon: "minecraft:skeleton_skull"
+			id: "279BB02B704D8149"
+			rewards: [{
+				id: "46EF4291BB72D857"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "1D5B4A95C324AD08"
+				title: "Lanzando Maldiciones"				type: "checkmark"
+			}]
+			x: -5.5d
+			y: 11.5d
+		}
+		{
+			dependencies: ["51E951EE8CE87653"]
+			description: ["&7Los únicos métodos conocidos para levantar una maldición de una persona afligida son realizar el apropiado Rito de Eliminación de Maldición."]			icon: "betterarcheology:creeper_fossil_head"
+			id: "14301CB90C114A3A"
+			rewards: [{
+				id: "661EC0E4DE7DFD2F"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "7DB89947819B57A2"
+				title: "Eliminando maldiciones"				type: "checkmark"
+			}]
+			x: -7.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["4596FE789462F045"]
+			description: ["&7Algunos objetos pueden ser imbuidos con propiedades mágicas para ayudar al usuario. Esto se llama una infusión."]			icon: "soulsweapons:infused_blackstone"
+			id: "5C6FEDC36F9CDCA3"
+			rewards: [{
+				id: "1607E7F0B3D59624"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "503EFA6E02738B5D"
+				title: "Rituales de Infusión"				type: "checkmark"
+			}]
+			x: -4.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["5C6FEDC36F9CDCA3"]
+			description: [
+				"&7Imbue una escoba Estándar con el poder del vuelo, permitiendo que la Bruja o el brujo la monten."				""
+				"&7Los controles predeterminados son WASD, Espacio/Ctrl Izquierdo y c/v."			]
+			id: "46690325565C8E97"
+			rewards: [{
+				id: "68F96FD23D954500"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "513F79C3DDBA9597"
+				item: "enchanted:enchanted_broomstick"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["1597CAC3E8A7377E"]
+			description: ["&7Invoca al familiar ligado al lanzador del rito, haciendo que se teletransporte al círculo de conjuro. Este rito es capaz de invocar familiares despedidos o fallecidos."]			icon: "mcwholidays:cat_wall_deco_1"
+			id: "40DC2AD2DDB5CB21"
+			rewards: [{
+				id: "3599D51352218EA1"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "0A6926C04AA50CEA"
+				title: "Invocar Familiar"				type: "checkmark"
+			}]
+			x: -8.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["4596FE789462F045"]
+			description: ["Los &7Ritos de Translocación&7 están destinados a transportar objetos desde y hasta z."]			icon: {
+				Count: 1
+				id: "enchanted:otherwhere_chalk"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "7ECECF07C599F6CD"
+			rewards: [{
+				id: "3AB6613B4E9B9873"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "6886F59A86B6DC58"
+				title: "Transposición"				type: "checkmark"
+			}]
+			x: -4.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["7ECECF07C599F6CD"]
+			description: ["&7Traslada todo el hierro útil desde debajo del Círculo hasta la Superficie, dejando atrás la Piedra."]			icon: "minecraft:raw_iron"
+			id: "748177D51D81616D"
+			rewards: [
+				{
+					count: 32
+					id: "5493F12F910EBEB4"
+					item: "minecraft:raw_iron"
+					type: "item"
+				}
+				{
+					id: "25A4084CD3E0E320"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "375DA6E02368FEEA"
+				item: "minecraft:raw_iron"
+				type: "item"
+			}]
+			title: "Transponer Hierro"			x: -2.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["4596FE789462F045"]
+			description: [
+				"&7Existen múltiples ritos de Entorno, que cambian el entorno alrededor del Círculo de Magia o invocan/procesan Objetos."				""
+				"&7Esto a menudo puede resultar peligroso."				""
+				""
+				"&7Los ritos incluyen: Asar comida, invocar un bosque alrededor del círculo, invocar una tormenta eléctrica, hacer que ocurra un eclipse, hacer crecer plantas, sanar animales y curar a los aldeanos."			]
+			icon: "minecraft:oak_sapling"
+			id: "4EC000B13E071D0A"
+			rewards: [{
+				id: "6AA7F1992F16322C"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "4C7D19F20F2CC49A"
+				title: "Rituales en el Mundo"				type: "checkmark"
+			}]
+			x: -3.5d
+			y: 11.0d
+		}
+	]
+	subtitle: ["Enchanted:Witchcraft"]
+	title: "Brujería y Rituales"}

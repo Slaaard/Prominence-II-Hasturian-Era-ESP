@@ -27,6 +27,7 @@ Si deseas contribuir directamente al mantenimiento de las traducciones:
 Esta traducción ha sido **probada y funciona correctamente** en las siguientes versiones del ModPack:
 
 - `v3.9.26`
+- `v4.0.1hf WIP - Trabajo en Progreso`
 
 No se garantiza compatibilidad con versiones anteriores o futuras. Si decides probarla en otra versión, ¡cuéntame tu experiencia creando un issue o dejando un comentario en el video tutorial! Tu feedback puede ayudarme a mantener esta traducción actualizada. 🔧
 
