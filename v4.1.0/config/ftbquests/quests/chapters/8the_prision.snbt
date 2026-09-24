@@ -1,0 +1,583 @@
+{
+	autofocus_id: "6D2F2513F741BEBA"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "8the_prision"
+	group: "3E586F2160161EEA"
+	icon: "graveyard:dark_iron_bars"
+	id: "419EFD597601A50B"
+	images: [
+		{
+			height: 3.0d
+			image: "minecells:item/blood_sword"
+			rotation: 0.0d
+			width: 3.0d
+			x: -4.0d
+			y: -0.5d
+		}
+		{
+			dependency: "7FA12D0EE258394E"
+			height: 2.5d
+			image: "minecells:item/boss_stem_cell"
+			rotation: 0.0d
+			width: 2.5d
+			x: -3.0d
+			y: -9.0d
+		}
+		{
+			dependency: "786169EB402AB151"
+			height: 1.5d
+			image: "minecells:item/conjunctivius_respawn_rune"
+			rotation: 0.0d
+			width: 1.5d
+			x: -6.5d
+			y: -7.0d
+		}
+		{
+			dependency: "392849A6BB50F469"
+			height: 2.5d
+			image: "minecells:item/concierge_respawn_rune"
+			rotation: 0.0d
+			width: 2.5d
+			x: 3.0d
+			y: -11.5d
+		}
+		{
+			height: 1.0d
+			image: "minecells:item/health_flask"
+			rotation: 0.0d
+			width: 1.0d
+			x: 3.5d
+			y: 1.0d
+		}
+		{
+			height: 3.0d
+			image: "minecells:item/assassins_dagger"
+			rotation: 0.0d
+			width: 3.0d
+			x: 5.5d
+			y: -2.0d
+		}
+		{
+			height: 3.0d
+			image: "minecells:item/big_chain"
+			rotation: 0.0d
+			width: 3.0d
+			x: -7.5d
+			y: -0.5d
+		}
+		{
+			height: 3.0d
+			image: "minecells:item/big_chain"
+			rotation: 0.0d
+			width: 3.0d
+			x: -7.5d
+			y: 2.0d
+		}
+		{
+			height: 3.0d
+			image: "minecells:item/big_chain"
+			rotation: 0.0d
+			width: 3.0d
+			x: -7.5d
+			y: 4.5d
+		}
+		{
+			height: 1.2d
+			image: "minecells:block/crate"
+			rotation: 0.0d
+			width: 1.2d
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			height: 1.2d
+			image: "minecells:block/crate_top"
+			rotation: 0.0d
+			width: 1.2d
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			height: 1.2d
+			image: "minecells:block/crate"
+			rotation: 0.0d
+			width: 1.2d
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			height: 1.2d
+			image: "minecells:block/chain_pile_block"
+			rotation: 0.0d
+			width: 1.2d
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			height: 3.0d
+			image: "minecells:item/broadsword"
+			rotation: 0.0d
+			width: 3.0d
+			x: 3.5d
+			y: -8.5d
+		}
+		{
+			height: 2.0d
+			image: "minecells:item/explosive_bolt"
+			rotation: 0.0d
+			width: 2.0d
+			x: -3.0d
+			y: -4.5d
+		}
+		{
+			height: 2.0d
+			image: "minecells:item/monster_cell"
+			rotation: 0.0d
+			width: 2.0d
+			x: 4.5d
+			y: -4.5d
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["6D2F2513F741BEBA"]
+			description: [
+				""
+				"{image:minecells:textures/gui/guidebook/images/prison.png width:100 height:100 align:center}"			]
+			id: "0D23A31DAF3866F4"
+			rewards: [{
+				count: 6
+				id: "4A4473CE89392149"
+				item: "minecells:health_flask"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "La Prisión es la primera de las tres grandes Dimensiones de Minecells."			tasks: [{
+				dimension: "minecells:prison"
+				icon: "graveyard:dark_iron_bars"
+				id: "0E868C4F785876CA"
+				title: "Ingresa a la prisión"				type: "dimension"
+			}]
+			title: "&8Ingresa a la prisión"			x: 0.0d
+			y: 1.875d
+		}
+		{
+			dependencies: ["786169EB402AB151"]
+			id: "056835280827D016"
+			rewards: [
+				{
+					id: "2FCF73BFB5EB1746"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 8
+					id: "2634DBDF6AD90B9B"
+					item: "minecells:sewer_calamari"
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			subtitle: "Aparece en &1La Guarida&r, la cual se puede encontrar después de obtener una &dRuna de Vid&r. Para infligir daño al &dConjunctivius&r, primero debes matar a los tentáculos."			tasks: [{
+				entity: "minecells:conjunctivius"
+				icon: {
+					Count: 1
+					id: "minecells:tentacle"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "60BB85E2901C9AFB"
+				title: "Derrota a Conjunctivius"				type: "kill"
+				value: 1L
+			}]
+			title: "&lEnfrentamiento de jefe: &d&lConjunctivius"			x: -4.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["0D23A31DAF3866F4"]
+			description: [
+				""
+				"{image:minecells:textures/gui/guidebook/images/promenade.png width:100 height:100 align:center}"			]
+			id: "3C8D91F2793CECAD"
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "&7Encontrado al adentrarse profundamente en la Prisión. &eSe sugiere llevar una piedra de viaje o un agujero de gusano de bolsillo para regresar a tu hogar."			tasks: [{
+				dimension: "minecells:promenade"
+				icon: "minecells:promenade_torch"
+				id: "3D4982DEF40E26A6"
+				title: "Visita el Paseo"				type: "dimension"
+			}]
+			title: "&7Ingresa a el &cPaseo"			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3F0FA8C53795453D"]
+			id: "58E9FDE95BB414C8"
+			subtitle: "Las Células de Monstruo caen de los monstruos en la dimensión &8Prisión &r."			tasks: [{
+				id: "5A6C4572411834AA"
+				item: "minecells:monster_cell"
+				type: "item"
+			}]
+			title: "Saquear una Celda de Monstruo"			x: 2.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["58E9FDE95BB414C8"]
+			id: "364E9528AE5F1047"
+			subtitle: "Algunas armas fabricadas en el Creador Celular requieren Acero Infundido Celular para su creación. Tenlo en cuenta."			tasks: [{
+				id: "492AFFEA634E0376"
+				item: "minecells:cell_infused_steel"
+				type: "item"
+			}]
+			title: "Craftea algo de acero infundido con células &bCell-Infused &r"			x: 3.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["0D23A31DAF3866F4"]
+			description: ["&eSe puede elaborar mediante células con Tripas y Células de Monstruo."]			id: "447E7AA3CB192FE4"
+			rewards: [{
+				count: 10
+				id: "0A6ADFFF5197516C"
+				item: "minecells:health_flask"
+				type: "item"
+			}]
+			subtitle: "El Frasco de Vida es un objeto de gran utilidad que restaura el 10% de tu salud máxima y otorga regeneración por unos segundos."			tasks: [{
+				icon: "minecells:health_flask"
+				id: "2D109EBD7B56015A"
+				item: "minecells:health_flask"
+				title: "¡Curación Rápida!"				type: "item"
+			}]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			description: [
+				"&7El Portal del Overworld es tu entrada a la Prisión, una de 3 Dimensiones que contiene 2 jefes y un montón de botín!"				""
+				"&7Debido a la gran cantidad de cofres, es ideal para encontrar recursos, Espadas Simples ¡y mucho más!"			]
+			id: "69D69BD1D3500C6A"
+			rewards: [{
+				id: "2FE408F561BBBECB"
+				type: "xp"
+				xp: 100
+			}]
+			size: 1.2d
+			tasks: [{
+				icon: {
+					Count: 1
+					id: "minecells:prison_doorway"
+					tag: {
+						BlockEntityTag: { }
+					}
+				}
+				id: "196E583EF3C77C8B"
+				structure: "minecells:overworld_portal"
+				title: "Encuentra el Portal del Overworld"				type: "structure"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["69D69BD1D3500C6A"]
+			description: [
+				"El Portal que acabas de encontrar es también el camino para &eselect&r &7a qué Dimensión quieres ir. Muchos de ellos tienen un Teletransporte en el End, que te traen de vuelta al&e Overworld. &r"				""
+				"&7Puedes abrir el Portal para &etodos&r &7o solo para ti&r.&7 Todos estarán en la misma Dimensión si decides compartirla. &eEl botín está instanciado por jugador&r&7 y los mobs aparecen dependiendo de cuántos jugadores traigas contigo."			]
+			icon: {
+				Count: 1
+				id: "minecells:prison_doorway"
+				tag: {
+					BlockEntityTag: { }
+				}
+			}
+			id: "6D2F2513F741BEBA"
+			rewards: [{
+				id: "18F543067E94FFB0"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "20CE52F5F638929B"
+				title: "Portales"				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["52A09B92E3A16003"]
+			description: [
+				"Para obtener la Runa de la Enredadera, debes derrotar a un &eEnemigo Élite&r."				""
+				"Derrota al enemigo y reclama la Runa."			]
+			id: "32AD907B1C467139"
+			rewards: [
+				{
+					id: "7876D2FF42680DBE"
+					type: "xp"
+					xp: 100
+				}
+				{
+					advancement: "minecells:vine_rune"
+					auto: "enabled"
+					criterion: ""
+					id: "3249D08403A56801"
+					type: "advancement"
+				}
+			]
+			tasks: [{
+				id: "0409EF76ACF617D8"
+				item: {
+					Count: 1
+					id: "minecells:vine_rune"
+					tag: {
+						Damage: 0
+					}
+				}
+				title: "Obtén una Runa de Enredadera"				type: "item"
+			}]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3C8D91F2793CECAD"]
+			description: [
+				"&7Encontrar la Runa de la Vid es simple. &eRevisa las Señales&r &7dispersas por los senderos en busca de la Runa de la Vid. Estas te guiarán directamente hasta la Runa de la Vid y las Murallas."				""
+				"&7&nNecesitarás la Runa de la Vid para continuar.&r"			]
+			icon: "minecells:arrow_sign"
+			id: "52A09B92E3A16003"
+			rewards: [{
+				id: "47452E5B3A60781E"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "43B67FFBA352B18B"
+				title: "Encuentra la Runa de la Enredadera"				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["52A09B92E3A16003"]
+			description: [
+				"&7Usa la runa de la Enredadera en la Enredadera, encontrada con los mismos Signos que has usado para encontrar la Runa de la Enredadera."				""
+				"&7Simplemente utiliza la Runa de Enredadera en el bloque de Enredadera que se encuentra en el End."				""
+				""
+				"{image:minecells:textures/gui/guidebook/images/runic_vine_plant.png width:100 height:100 align:center}"			]
+			id: "19A13E818C2E97D7"
+			rewards: [{
+				id: "06321FC0D60A986A"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "minecells:vine_rune"
+				criterion: ""
+				id: "6ABACEEF3F0409D0"
+				type: "advancement"
+			}]
+			title: "Jack y el Porotonabeanos"			x: 0.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["19A13E818C2E97D7"]
+			description: [
+				"&7El Crafteador de Células puede usarse para craftear Armas, Pociones, Objetos arrojadizos e incluso algo de Decoración para tu base."				""
+				"&7Ten en cuenta que muchas armas y elementos similares se desbloquean a través de ciertos hitos, como matar a un enemigo una cantidad específica de veces, o visitar una dimensión específica."				""
+				""
+				"&7&nNota:&r&3Para terminar esta misión, necesitarás encontrar el Fabricador de Células No Fabricable e interactuar con él para completar esta misión.&r"			]
+			id: "3F0FA8C53795453D"
+			rewards: [{
+				id: "2C8A86386DF30D96"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "¡También puedes craftear estos!"			tasks: [{
+				icon: "minecells:cell_crafter"
+				id: "65448170569AF6B8"
+				observe_type: 0
+				timer: 0L
+				title: "Encuentra al Creador de Celdas al final de la Promenada en el End"				to_observe: "minecells:unbreakable_cell_crafter"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["3F0FA8C53795453D"]
+			description: [
+				"&7Las Murallas son el nivel final antes de Concierge. Las Murallas están altas en el cielo, &elo que significa que caer no te matará, sino que te reiniciará&r&7. Puedes volver al Overworld desde aquí para continuar. &eTrae bloques y quizás un Planeador contigo.&r"				""
+				""
+				"{image:minecells:textures/gui/guidebook/images/ramparts.png width:100 height:100 align:center}"			]
+			icon: {
+				Count: 1
+				id: "minecells:ramparts_doorway"
+				tag: {
+					BlockEntityTag: { }
+				}
+			}
+			id: "7FA12D0EE258394E"
+			rewards: [
+				{
+					id: "36A58D26A98BFA3D"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 12
+					id: "55B57F3317E4C4F4"
+					item: "minecells:health_flask"
+					type: "item"
+				}
+			]
+			tasks: [{
+				biome: "minecells:ramparts"
+				icon: {
+					Count: 1
+					id: "minecells:ramparts_doorway"
+					tag: {
+						BlockEntityTag: { }
+					}
+				}
+				id: "7545EF04441CAA9D"
+				title: "Visita las Murallas"				type: "biome"
+			}]
+			title: "Visita las Murallas"			x: 0.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["7FA12D0EE258394E"]
+			description: ["Llegar al Conserje significa encontrar el Portal al Puente Negro."]			icon: "minecells:hardstone"
+			id: "5D643BB63647DB8A"
+			tasks: [{
+				id: "57CDDC8701890BD7"
+				type: "checkmark"
+			}]
+			title: "Llegando a la Conserjería"			x: 0.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["5D643BB63647DB8A"]
+			description: ["&7No hay mucho en esta Dimensión. Solo un Puente y algo que matar. La pregunta es, ¿eres tú, o él?"]			icon: {
+				Count: 1
+				id: "minecells:black_bridge_doorway"
+				tag: {
+					BlockEntityTag: { }
+				}
+			}
+			id: "392849A6BB50F469"
+			rewards: [
+				{
+					count: 6
+					id: "2F8795B2E69CDA3E"
+					item: "minecells:health_flask"
+					type: "item"
+				}
+				{
+					id: "704A8F3D54F2757A"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				biome: "minecells:black_bridge"
+				icon: {
+					Count: 1
+					id: "minecells:black_bridge_doorway"
+					tag: {
+						BlockEntityTag: { }
+					}
+				}
+				id: "51DE4059A6FD8FC3"
+				title: "Visita el Puente Negro"				type: "biome"
+			}]
+			title: "Visita el Puente Negro para confrontar al Conserje"			x: 0.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["392849A6BB50F469"]
+			id: "289AE54974A0835D"
+			rewards: [
+				{
+					advancement: "minecells:concierge"
+					auto: "enabled"
+					criterion: ""
+					id: "70D2D628909C7A56"
+					title: "¡Desenrollado!"					type: "advancement"
+				}
+				{
+					id: "658AB9CBDC52C5BB"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 7
+					id: "09EA426333980BDB"
+					item: "minecells:health_flask"
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "minecells:concierge"
+				icon: "minecells:concierge_respawn_rune"
+				id: "02FB4335C4239BE5"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Asesinar al Conserje"			x: 0.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["7FA12D0EE258394E"]
+			description: [
+				"&7La insoportable cripta es donde se encuentran los peores de los peores."				"{image:minecells:textures/gui/guidebook/images/insufferable_crypt.png width:100 height:100 align:center}"			]
+			icon: {
+				Count: 1
+				id: "minecells:insufferable_crypt_doorway"
+				tag: {
+					BlockEntityTag: { }
+				}
+			}
+			id: "786169EB402AB151"
+			rewards: [{
+				id: "52D48EFD2E3D89A8"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				biome: "minecells:insufferable_crypt"
+				icon: {
+					Count: 1
+					id: "minecells:insufferable_crypt_doorway"
+					tag: {
+						BlockEntityTag: { }
+					}
+				}
+				id: "4FA59940B75D3D3D"
+				title: "Visita la Tumba Insoportable"				type: "biome"
+			}]
+			title: "Visita la Tumba Insoportable"			x: -2.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["3C8D91F2793CECAD"]
+			description: ["&7¿Te gustaron los elevadores en Minecells? ¡Puedes construirlos tú mismo!&7"]			id: "033D13B0BF22DB3D"
+			rewards: [{
+				id: "0875AA681088B43A"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				count: 2L
+				id: "271203E170919B3C"
+				item: { Count: 2, id: "minecells:elevator_mechanism" }
+				title: "Craftear dos Mecanismos Elevador"				type: "item"
+			}]
+			title: "&7Construyendo un ascensor"			x: -2.0d
+			y: -1.0d
+		}
+	]
+	title: "&7Células de mina"}

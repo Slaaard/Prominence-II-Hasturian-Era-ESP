@@ -1,0 +1,911 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "eenchanting"
+	group: "5EA21B61C2E147CB"
+	icon: {
+		Count: 1
+		id: "ftbquests:custom_icon"
+		tag: {
+			Icon: "minecraft:item/enchanted_book"
+		}
+	}
+	id: "472AF31E92BAA1CC"
+	images: [{
+		height: 1.0d
+		image: "quark:textures/attribute/staff_damage.png"
+		rotation: 0.0d
+		width: 1.0d
+		x: -18.0d
+		y: 11.0d
+	}]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Para comenzar tu viaje de Encantamiento, conoces lo básico: consigue una Mesa de Encantamiento."				""
+				"&7 Al usar una mesa de encantamientos, verás tres barras en la parte inferior: Eterna, Cuántica y Arcana."				""
+				"&7 &aEterna&7 - Controla el nivel de tu Mesa de Encantamiento. Esto cambia el costo, pero también los encantamientos que puedes obtener. El nivel de EXP es el doble (2x) del de Eterna, por lo que 50 Eterna requiere 100 Niveles para encantar."				""
+				"&7 &4Cuanta&7 - Caos puro; cuanto más tienes, más aleatorio se vuelve todo. No se recomienda llevarlo al máximo."				""
+				"&7 &5Arcana&7 - Esta estadística cambia la rareza y la cantidad de encantamientos. No querrás que su máximo te dé cosas como Protección o Fuego Solar."			]
+			id: "2F8B1BF5905F954D"
+			rewards: [{
+				id: "55EED9C1AD97DB82"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "pentagon"
+			size: 2.0d
+			subtitle: "Mejorando aún más tu equipo"			tasks: [{
+				id: "29BBF4C4493B2D31"
+				item: "minecraft:enchanting_table"
+				type: "item"
+			}]
+			title: "La Mesa Encantadora"			x: -1.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["2F8B1BF5905F954D"]
+			description: [
+				"&7Para continuar en tu viaje, tu próximo paso es la Librería Oceánica o la Librería Infernal. Esto te proporcionará algunas de tus primeras estadísticas para tu Encantamiento. Necesitarás 15 en total o una mezcla de ambas para empezar por completo."				"Craftea unos cuantos más de cualquiera de ellos para infundirlos."			]
+			hide_until_deps_complete: true
+			id: "379C7E6854F4F226"
+			rewards: [{
+				id: "21C7579D17F3F929"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "¡Empecemos!"			tasks: [{
+				count: 5L
+				id: "7CFE22664BFEA884"
+				item: "zenith:seashelf"
+				type: "item"
+			}]
+			title: "Comenzando, Librerías Oceánicas"			x: -0.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["2F8B1BF5905F954D"]
+			description: [
+				"&7Para continuar en tu viaje, tu próximo paso es la Librería Oceánica o la Librería Infernal. Esto te proporcionará algunas de tus primeras estadísticas para tu Encantamiento. Necesitarás 15 en total o una mezcla de ambas para empezar por completo."				"Craftea unos cuantos más de cualquiera de ellos para infundirlos."			]
+			hide_until_deps_complete: true
+			id: "52D4F78DE9C64FF3"
+			rewards: [{
+				id: "38792BBCB5C18018"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "¡Empecemos!"			tasks: [{
+				count: 5L
+				id: "3945BAB14D78B572"
+				item: { Count: 5, id: "zenith:hellshelf" }
+				type: "item"
+			}]
+			title: "Comenzando, Librerías Infernales"			x: 0.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"52D4F78DE9C64FF3"
+				"379C7E6854F4F226"
+			]
+			dependency_requirement: "one_completed"
+			description: ["&7También tendrás que crear muchos de estos, &45-10&7; sin embargo, tener más nunca está de más, es mejor excederse que quedarse corto."]			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			id: "2B99DDA42BB7716C"
+			rewards: [{
+				id: "561CFBB9B1F0D4CA"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "No tan potente como Vaaz"			tasks: [{
+				count: 5L
+				id: "44D305E5285AAEE1"
+				item: { Count: 5, id: "zenith:infused_hellshelf" }
+				type: "item"
+			}]
+			title: "Más caliente que antes"			x: 1.0d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"52D4F78DE9C64FF3"
+				"379C7E6854F4F226"
+			]
+			dependency_requirement: "one_completed"
+			description: ["Craftea un par de estos, quizás un par más para después, &45-10&7 debería ser suficiente para el futuro."]			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			id: "75D6FF466F4DA932"
+			rewards: [{
+				id: "64CBDD9BE4077D57"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "No lo sé. Apenas soy un novato."			tasks: [{
+				count: 5L
+				id: "4C5147D7218117A8"
+				item: "zenith:infused_seashelf"
+				type: "item"
+			}]
+			title: "¿Estantes o conchas marinas?"			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["75D6FF466F4DA932"]
+			description: [
+				"&7Necesitarás al menos 2 de las siguientes Librerías: Librería Oceánica Cristalina, Librería Oceánica Forjada con Corazón, Librería Llameante o Librería Luminiscente."				"&7 Esto creará 15 Estantes Infundidos y dos de los más altos, lo que debería llevarte a 30 Eterna, siempre y cuando hayas seguido esto."			]
+			hide_dependent_lines: true
+			id: "55DC0E4792D27682"
+			rewards: [{
+				id: "2DD241DDC4714A0E"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "Hecho con amor ❤️"			tasks: [{
+				id: "39013B63D1996B34"
+				item: "zenith:heart_seashelf"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["75D6FF466F4DA932"]
+			dependency_requirement: "one_completed"
+			description: [
+				"&7Necesitarás al menos 2 de las siguientes Librerías: Librería Oceánica Cristalina, Librería Oceánica Forjada del Corazón, Librería Llameante o Librería Luminiscente."				"&7 Esto creará 15 Estantes Infundidos y dos de los más altos, lo que debería llevarte a 30 Eterna, siempre y cuando hayas seguido esto."			]
+			hide_dependent_lines: true
+			id: "4011B9F44111D91E"
+			rewards: [{
+				id: "5F0672AF47DC0643"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "¡Brillante!"			tasks: [{
+				id: "0250CC346A0DD595"
+				item: "zenith:crystal_seashelf"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["2B99DDA42BB7716C"]
+			dependency_requirement: "one_completed"
+			description: [
+				"&7Necesitarás al menos 2 de cualquiera de las siguientes librerías: Librerías Oceánicas Cristalinas, Librerías Oceánicas Forjadas con Corazón, Librería Llameante o Librería Luminiscente."				"&7 Esto creará 15 Estantes Infundidos y dos de los más altos, lo que debería llevarte a 30 Eterna, siempre y cuando hayas seguido esto."			]
+			hide_dependent_lines: true
+			id: "760BEB0339ED65A9"
+			rewards: [{
+				id: "17F855382C24A86F"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "¡Se está calentando!"			tasks: [{
+				id: "15378E2783A5AAB3"
+				item: "zenith:blazing_hellshelf"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["2B99DDA42BB7716C"]
+			dependency_requirement: "one_completed"
+			description: [
+				"&7Necesitarás al menos 2 de las siguientes librerías: Librerías Oceánicas Cristalinas, Librerías Oceánicas Forjadas con Corazón, Librería Llameante o Librería Luminiscente."				"&7 Esto creará 15 Estantes Infundidos y dos de los más altos, lo que debería llevarte a 30 Eterna, siempre y cuando hayas seguido esto."			]
+			hide_dependent_lines: true
+			id: "7F5414CC388648FC"
+			rewards: [{
+				id: "73E6B66E82C0771C"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "Espero que no sea Radiación"			tasks: [{
+				id: "65876EEF7C4D9EA6"
+				item: "zenith:glowing_hellshelf"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"4011B9F44111D91E"
+				"760BEB0339ED65A9"
+				"7F5414CC388648FC"
+				"55DC0E4792D27682"
+			]
+			dependency_requirement: "one_completed"
+			description: ["&7Este es tu próximo paso; aprenderás a odiarlos, o a amarlos, dependiendo de si aún estás cautivado o no. Asegúrate de llevarte todo de una ciudad antigua, confía en mí, lo necesitarás. Los fragmentos de eco serán muy importantes en el siguiente paso."]			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			id: "3638B82292E58322"
+			rewards: [{
+				id: "7613C7BF62A57A0F"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "Dormido, pero no muerto"			tasks: [{
+				count: 5L
+				id: "21B4339658E55FEF"
+				item: { Count: 5, id: "zenith:dormant_deepshelf" }
+				type: "item"
+			}]
+			title: "ZZZZZZZZZZZZZZZZ"			x: 1.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["3638B82292E58322"]
+			description: ["&7No te preocupes, no muerden, son tu siguiente paso, aunque se usan principalmente para el crafteo, ¡así que haz tantos como puedas hasta que puedas hacer unos 8!"]			id: "181E4D8DC20A161F"
+			rewards: [{
+				id: "1A26975999222863"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "¡DESPIERTA!"			tasks: [{
+				count: 5L
+				id: "7DA53A17D1F442CF"
+				item: { Count: 5, id: "zenith:deepshelf" }
+				type: "item"
+			}]
+			title: "Cuanto más profundo el estante, más profundos tus bolsillos"			x: 2.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["181E4D8DC20A161F"]
+			description: ["&7Necesitarás 8 de estos, estos y/o los otros para llegar a tu destino, infusiones y buenos encantamientos."]			id: "14688027AF83AD58"
+			rewards: [{
+				id: "7667E39FE00B63FD"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "Un sonido distante, como si un corazón latiera en algún lugar..."			tasks: [{
+				id: "415BC1C4DB113498"
+				item: "zenith:echoing_deepshelf"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["181E4D8DC20A161F"]
+			description: ["&7Necesitarás 8 de estos, estos y/o los otros para llegar a tu destino, infusiones y buenos encantamientos."]			id: "7BE41C566915CAC0"
+			rewards: [{
+				id: "3C1E9BFF3F769D2E"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "Como si hubiera tocado algo, no debió hacerlo..."			tasks: [{
+				id: "79ED4BC5C5C5D852"
+				item: "zenith:soul_touched_deepshelf"
+				type: "item"
+			}]
+			x: 4.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["1B0F69F532F25CED"]
+			description: [
+				"&7Muchos Tomos hacen muchas cosas. Aquí tienes un desglose breve:"				""
+				"Los &7Tomes de desguace y extracción&7 se utilizan principalmente para obtener encantamientos de los objetos."				""
+				"&7Los diferentes Tomos de equipo pueden usarse para obtener ciertos encantamientos que solo son posibles en algunos conjuntos de equipo o piezas de armadura, como Caída de Plumas."			]
+			id: "3DCC7DFC27102E56"
+			rewards: [
+				{
+					count: 8
+					id: "21DEA676A6696DFF"
+					item: "zenith:scrap_tome"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "4F49EBEDED48949C"
+					item: "zenith:pickaxe_tome"
+					type: "item"
+				}
+				{
+					id: "6B1BE2D2621D208D"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "Tomos"			tasks: [{
+				id: "67A155F5E166C842"
+				type: "checkmark"
+			}]
+			title: "¿Qué son los Tomos?"			x: 4.5d
+			y: -12.0d
+		}
+		{
+			dependencies: ["5D65F9ABAFC04598"]
+			dependency_requirement: "one_completed"
+			description: ["&7&4Puedes infundir Tomos&7, los Tomos son excelentes para extraer Encantamientos de equipo, dividiéndolos, con, por ejemplo, un Yunque encantado con &eAnvil enchanted with Splitting&7, esto hará que el libro"]			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "minecraft:enchanting_table"
+			id: "1B0F69F532F25CED"
+			rewards: [{
+				id: "4EBEBE754EDFD150"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			shape: "pentagon"
+			size: 2.0d
+			subtitle: "Suena emocionante. ¿Qué es aquello?"			tasks: [
+				{
+					count: 3L
+					id: "0FE9FC98DF5C07A0"
+					item: { Count: 3, id: "zenith:melonshelf" }
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "2269676675535AEF"
+					item: { Count: 3, id: "minecraft:bookshelf" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "158A742BA6990074"
+					item: { Count: 8, id: "zenith:echoing_sculkshelf" }
+					type: "item"
+				}
+			]
+			title: "Tu Primera Configuración de Infusión"			x: 5.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["14688027AF83AD58"]
+			description: ["¡Mejoran los estantes que acabas de hacer, necesitarás esto para el siguiente paso!"]			id: "5D65F9ABAFC04598"
+			rewards: [{
+				id: "61E5B6DC54ED44D9"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "Un zumbido..."			tasks: [{
+				count: 8L
+				id: "0195AEE90B3A28AD"
+				item: "zenith:echoing_sculkshelf"
+				type: "item"
+			}]
+			title: "Los ecos de las Profundidades."			x: 3.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["2F8B1BF5905F954D"]
+			description: ["&7A veces te encuentras con objetos que otorgan maldiciones; estas maldiciones no pueden ser eliminadas de forma normal, sino que requieren una Telaraña Especial, de lo contrario, no se pueden quitar."]			id: "39501B35F8A9520C"
+			rewards: [
+				{
+					count: 4
+					id: "3DE9DD8EFDD49D8D"
+					item: "minecraft:prismarine_shard"
+					type: "item"
+				}
+				{
+					id: "335DEF7D39E00FDA"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "¡Maldición!"			tasks: [{
+				id: "1DD01687EDBB66CA"
+				item: "zenith:prismatic_web"
+				type: "item"
+			}]
+			title: "¡Maldiciones!"			x: -2.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1B0F69F532F25CED"]
+			dependency_requirement: "one_completed"
+			description: [
+				"&7Afrontar el Aliento de Dragón sin ser un dentista es difícil; hay dos caminos:"				""
+				"&7&9Obtenerlo del dragón durante la batalla&7. Es bastante sencillo: solo lleva muchas botellas y captura su aliento."				""
+				"&7&9Aldeanos Alquimistas&7 también pueden venderlo, aunque es un intercambio de Nivel superior."				""
+				"&7Una forma muy poco confiable es también saquear mazmorras, como Shiraz, es probable, pero nunca cero."			]
+			id: "3CC8482AB27413C3"
+			rewards: [{
+				id: "3071D1638FAAAF49"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "¡Menta!"			tasks: [{
+				id: "306E3015FF1A27CA"
+				item: "minecraft:dragon_breath"
+				type: "item"
+			}]
+			title: "Excursión: Aliento de Dragón"			x: 3.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["3CC8482AB27413C3"]
+			id: "6D97D1472D47E236"
+			rewards: [{
+				count: 3
+				id: "2446D43D8683AF42"
+				item: "minecraft:dragon_breath"
+				type: "item"
+			}]
+			subtitle: "Aún más verde"			tasks: [{
+				count: 3L
+				id: "0F2CE0A37D163724"
+				item: { Count: 3, id: "zenith:infused_breath" }
+				type: "item"
+			}]
+			title: "Aliento de Dragón Infundido"			x: 3.0d
+			y: -12.0d
+		}
+		{
+			dependencies: [
+				"2B99DDA42BB7716C"
+				"75D6FF466F4DA932"
+				"181E4D8DC20A161F"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&7 Esto es, por mucho, &4el mejor objeto&r que puedas imaginar para tus encantamientos. &4Todos los encantamientos, almacenados&r en un solo bloque, ¡e incluso compatibles con AE2! ¿Qué más quieres? Solo haz que un bus de almacenamiento lo soporte y tendrás acceso a todos tus encantamientos y maldiciones favoritos."				""
+				"&7 &4se puede minar&r"			]
+			hide_dependency_lines: true
+			id: "01683B1B161E67AB"
+			rewards: [{
+				count: 2
+				id: "169ABD5DBB70C2A2"
+				item: {
+					Count: 1
+					id: "minecraft:enchanted_book"
+					tag: {
+						StoredEnchantments: [{
+							id: "minecraft:protection"
+							lvl: 5s
+						}]
+					}
+				}
+				type: "item"
+			}]
+			subtitle: "¡Contiene mucho!"			tasks: [{
+				id: "1F1F4DA2AB2D3456"
+				item: "zenith:library"
+				type: "item"
+			}]
+			x: 8.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["01683B1B161E67AB"]
+			description: ["&7Esto hace lo mismo, pero más grande, y además, más sofisticado, si me lo preguntas."]			id: "6E555092C38226CC"
+			subtitle: "¡Y yo creí que se había quemado!"			tasks: [{
+				id: "1B100A9D48825486"
+				item: "zenith:ender_library"
+				type: "item"
+			}]
+			title: "La Biblioteca de Alejandría"			x: 11.5d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"3CBCFFD3B30E10E0"
+				"5CC063470E38D1AA"
+				"286D2A30B3320935"
+			]
+			description: ["&7Necesitarás esto para La Biblioteca de Alejandría; la mayoría, si no todos, también serán necesarios para el siguiente paso, no te preocupes."]			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "minecraft:enchanting_table"
+			id: "01B622F25CE780AF"
+			rewards: [{
+				id: "7AC10A78B3C3FF62"
+				type: "xp_levels"
+				xp_levels: 30
+			}]
+			shape: "pentagon"
+			subtitle: "¡Ya casi lo terminas!"			tasks: [
+				{
+					count: 5L
+					id: "150113F1F7073B09"
+					item: { Count: 5, id: "zenith:endshelf" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "1EE3757E1307E447"
+					item: { Count: 2, id: "zenith:treasure_shelf" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6ECF86FB20B46A79"
+					item: { Count: 4, id: "zenith:echoing_sculkshelf" }
+					type: "item"
+				}
+			]
+			title: "Cómo encantar casi tan grande como los cañones principales"			x: 11.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["1B0F69F532F25CED"]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			id: "2684EE4739B501F6"
+			rewards: [{
+				id: "53B2CC2AB2A44EDC"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "Caótico por naturaleza"			tasks: [{
+				count: 5L
+				id: "7CAD7E899B740A3C"
+				item: { Count: 5, id: "zenith:endshelf" }
+				type: "item"
+			}]
+			title: "La última milla - Librerías del End"			x: 7.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["2684EE4739B501F6"]
+			description: ["&7Similar a la Librería Dracónica, también necesitarás más de estos; es mejor siempre fabricar un par más. Las varas del End se pueden crear y encontrar en Ciudades del End, ¡así que no deberías tener ningún problema para encontrar ninguna!"]			id: "5CC063470E38D1AA"
+			rewards: [{
+				id: "56673431B588EF62"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "¡Blanco nacarado!"			tasks: [{
+				count: 4L
+				id: "168712189D4FFCD1"
+				item: { Count: 4, id: "zenith:pearl_endshelf" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["2684EE4739B501F6"]
+			description: ["Las &7Cabezas de Dragón del End&7 se pueden encontrar en barcos. Necesitarás un par de estos estantes más tarde; es mejor que hagas unos 5 o 6 si puedes conseguir las cabezas."]			id: "286D2A30B3320935"
+			rewards: [{
+				id: "680672A17BE230CA"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "¡Rooooar!"			tasks: [{
+				id: "180727F1CD0353E7"
+				item: "zenith:draconic_endshelf"
+				type: "item"
+			}]
+			title: "Librería Dracónica"			x: 9.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["2684EE4739B501F6"]
+			description: ["&7Son costosos, pero no hay manera de eludirlos. Sus estadísticas son magníficas, y su efecto no es menos poderoso. Forja un par también si puedes disponer de los recursos."]			id: "3CBCFFD3B30E10E0"
+			rewards: [{
+				id: "75459C34259B5713"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "¡Brillo!"			tasks: [{
+				count: 2L
+				id: "79D4CEE65DF64B8D"
+				item: { Count: 2, id: "zenith:treasure_shelf" }
+				type: "item"
+			}]
+			title: "¡Brillante!"			x: 9.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["56C00181CBB95EB0"]
+			description: ["&7Utiliza cualquiera de las configuraciones para imbuir encantamientos."]			icon: "minecraft:enchanting_table"
+			id: "379E8A63DC6E5A5C"
+			rewards: [{
+				id: "6CADEC76C9C4EDEF"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			subtitle: "¡Por fin!"			tasks: [
+				{
+					count: 7L
+					id: "43379A33C0312849"
+					item: { Count: 7, id: "zenith:melonshelf" }
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "7207A14D2D67BE6F"
+					item: { Count: 6, id: "zenith:blazing_hellshelf" }
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "6C5E55FCEA69891F"
+					item: { Count: 5, id: "zenith:pearl_endshelf" }
+					type: "item"
+				}
+				{
+					id: "578078FD7001177F"
+					item: "zenith:draconic_endshelf"
+					type: "item"
+				}
+			]
+			title: "Infusión de Encanto: Cómo hacerlos Indestructibles I"			x: 11.0d
+			y: -12.5d
+		}
+		{
+			dependencies: ["56C00181CBB95EB0"]
+			description: ["&7¡Utiliza cualquiera de las configuraciones para poder imbuir encantos!"]			icon: "minecraft:enchanting_table"
+			id: "049AF60D64091458"
+			rewards: [{
+				id: "5617603B2193CC5B"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			subtitle: "¡Por fin!"			tasks: [
+				{
+					count: 5L
+					id: "6648BAF04E1A79DA"
+					item: { Count: 5, id: "zenith:draconic_endshelf" }
+					type: "item"
+				}
+				{
+					id: "7683F506288E5E74"
+					item: "zenith:treasure_shelf"
+					type: "item"
+				}
+				{
+					id: "2B9DE408A58CB038"
+					item: "minecraft:skeleton_skull"
+					type: "item"
+				}
+				{
+					count: 25L
+					id: "4CEA3A10F9008019"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "minecraft:candles"
+						}
+					}
+					title: "Cualquier #minecraft:velas"					type: "item"
+				}
+			]
+			title: "Infusión de Encanto: Cómo hacerlos Indestructibles II"			x: 13.0d
+			y: -12.5d
+		}
+		{
+			dependencies: ["01B622F25CE780AF"]
+			description: ["&7Esto es todo lo que necesitas, maximiza todo. Filtra con el Estante Marino de Filtración Acuática; puedes tener tantos como quieras. Asegúrate de reducir Arcana si deseas encantamientos como Protección o Clase, como Sunfire. Lo mejor es encantar por lotes y verterlo todo en una Biblioteca de Encantamiento."]			icon: "minecraft:enchanting_table"
+			id: "6D36893D5374B38B"
+			rewards: [
+				{
+					id: "1D92906E686EF072"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+				{
+					id: "6C919A3AAD22C952"
+					item: "prominent:molten_remnant"
+					type: "item"
+				}
+			]
+			size: 2.0d
+			subtitle: "ENCANTADO MÁXIMO"			tasks: [
+				{
+					count: 5L
+					id: "22C42D5B6451D475"
+					item: { Count: 5, id: "zenith:soul_touched_sculkshelf" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "7CC672CE8358F354"
+					item: { Count: 4, id: "zenith:echoing_sculkshelf" }
+					type: "item"
+				}
+				{
+					id: "630F2837F2F63237"
+					item: "zenith:draconic_endshelf"
+					type: "item"
+				}
+				{
+					id: "16FA226E9105028E"
+					item: "zenith:treasure_shelf"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "08F4523E38C248C7"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "minecraft:candles"
+						}
+					}
+					title: "Cualquier #minecraft:velas"					type: "item"
+				}
+				{
+					count: 3L
+					id: "2713D3D1E03B8E88"
+					item: { Count: 3, id: "zenith:rectifier_t3" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "467CB71A2261B501"
+					item: { Count: 2, id: "zenith:sightshelf_t2" }
+					type: "item"
+				}
+				{
+					id: "287901607B616925"
+					item: "zenith:filtering_shelf"
+					type: "item"
+				}
+			]
+			title: "&eLA MADRE DE TODOS LOS ENCHANTAMIENTOS"			x: 14.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["01B622F25CE780AF"]
+			description: ["&7Este es el momento en que finalmente puedes hacerlos irrompibles, como se prometió antes. Las próximas dos misiones te mostrarán tus mejores opciones."]			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			id: "56C00181CBB95EB0"
+			rewards: [{
+				id: "32A05BF7E1EBA11D"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "square"
+			subtitle: "¡Ahora hazlos indestructibles!"			tasks: [{
+				id: "4D5C7C609F415DBB"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "trinkets:hand/charm"
+					}
+				}
+				title: "Cualquier amuleto o adorno mágico"				type: "item"
+			}]
+			title: "Encantos II: El Boogaloo Eléctrico"			x: 12.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["2F8B1BF5905F954D"]
+			description: [
+				"&7 Los Encantos son una excelente manera de obtener efectos de Poción de mayor duración. Ten en cuenta que algunos están deshabilitados, pero la mayoría existen. Siempre se fabrican con 3 Pociones iguales, tienen durabilidad, lo que significa que tienes un par de opciones para evitar que se rompan:"				""
+				"&7 - Sin Rotura, combinado con Reparación puede hacer que duren mucho tiempo."				""
+				"&7 - Catalizador de Endurecimiento. Sé que son costosos para ti en este momento, así que ten uno para tu amuleto. Elige sabiamente si deseas usarlo en el que tienes ahora."				""
+				"&7 - Infusión, aprenderás de esto más adelante. ¡Sigue la línea de la misión un poco más hasta que estés preparado!"			]
+			id: "0D3EA083E83FE6AF"
+			rewards: [{
+				id: "428763DDFC7E1739"
+				item: "things:hardening_catalyst"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "¡Encantador!"			tasks: [{
+				id: "10EBBFF3F2982BD8"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "trinkets:hand/charm"
+					}
+				}
+				title: "Cualquier amuleto o adorno mágico"				type: "item"
+			}]
+			title: "Encantos I"			x: -0.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2F8B1BF5905F954D"]
+			description: ["&7Con el Lazo del End te &4puedes capturar la mayoría, si no todos, los mobs pasivos&r, &elos hostiles y otros jugadores no funcionan&7, para eso necesitarás SpatialIO. Úsalo para tu mascota querida, algunas ovejas que quieras llevar de vuelta a tu base o tal vez incluso para llenar tu Acuario."]			id: "7E791BE2C0D74016"
+			rewards: [{
+				id: "4E675E0EE80B1604"
+				item: {
+					Count: 1
+					id: "zenith:ender_lead"
+					tag: {
+						Damage: 0
+						entity_data: { }
+					}
+				}
+				type: "item"
+			}]
+			subtitle: "¡Esto NO es una Pokébola!"			tasks: [{
+				id: "0313B2BB589AD702"
+				item: {
+					Count: 1
+					id: "zenith:ender_lead"
+					tag: {
+						Damage: 0
+						entity_data: { }
+					}
+				}
+				type: "item"
+			}]
+			title: "Pokébola está registrada como marca comercial"			x: 1.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["2F8B1BF5905F954D"]
+			description: [
+				"&7Hay un par de artículos que puedes usar para obtener más niveles; aquí tienes una lista de ellos:"				""
+				"&7&9Armor&7: Danzante de Almas, totalmente ribeteado con ribetes de cuarzo (Plantilla de herrería aleatoria + Cuarzo)."				""
+				"Accesorios: Gancho Dorado y Sombrero Supersticioso"				""
+				"Mochila de &7&9Mochila&7: Mochila de Lapislázuli"				""
+				"Encantamientos de Armas que ayudan a &7: Botín, Recolector, Devorador de Almas y Conocimiento de las Eras (ESTE CONVIERTE ARTÍCULOS EN EXP, NO USAR EN JEFES)"				""
+				"&7&9Encantamiento de Armadura&7: Bolsa de Almas"				""
+				"&7No necesitas todos estos; existen otras formas de conseguir XP. Puedes seleccionar cuáles de estas creaciones fabricar y que realmente te serán útiles."			]
+			icon: "minecraft:experience_bottle"
+			id: "15AF68754CE02E4A"
+			rewards: [{
+				id: "5D49BC2EC790F43C"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "¡Necesitarás una tonelada!"			tasks: [{
+				id: "09987381BB96DE43"
+				title: "Cómo subir de nivel"				type: "checkmark"
+			}]
+			x: -2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2F8B1BF5905F954D"]
+			description: ["&7Los yunques pueden ser encantados con Obliteración y División; este último es increíblemente útil para dividir un libro encantado más grande que obtuviste en varios más pequeños. De hecho, es una de las únicas maneras de extraer solo algunos encantamientos de un arma o libro."]			id: "5D62225195633904"
+			rewards: [{
+				id: "59493EE82EBCFA4B"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "¡CLANG!"			tasks: [{
+				id: "31F16606F96454B7"
+				item: "minecraft:anvil"
+				type: "item"
+			}]
+			title: "Enchantado en Yunque"			x: -3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["52D4F78DE9C64FF3"]
+			dependency_requirement: "one_started"
+			description: ["&7Lágrimas de Ghast pueden ser intercambiadas por el Alquimista Oficial, el cual requiere una Mesa de Alquimista. A veces, las Lágrimas de Ghast se pueden encontrar en mazmorras de Nether. Los Ghasts tienden a tener una tasa de aparición más baja, así que ¡mucha suerte!"]			id: "65967FFB6D25BD30"
+			rewards: [{
+				id: "24EA0CB52EC9C2CA"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "¿Por qué llorar?"			tasks: [{
+				id: "3EC1DC3EF9D96059"
+				item: "minecraft:ghast_tear"
+				type: "item"
+			}]
+			title: "Obteniendo Lágrimas de Ghast"			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["379C7E6854F4F226"]
+			dependency_requirement: "all_started"
+			description: ["&7Estos dos pueden salir del embrujamiento masivo con un ventilador encapsulado y alguna forma de obtener Fuerza Rotacional, como una manivela, frente a un fuego de alma. Este método también puede usarse para embrujar en masa caballos para obtener el Alma No Muerta."]			icon: "minecraft:prismarine_shard"
+			id: "0AACB9207417BB72"
+			rewards: [{
+				id: "325B504046C091EB"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "Cuando el monumento está demasiado lejos"			tasks: [
+				{
+					id: "1EE29D15B252AEDB"
+					item: "minecraft:prismarine_shard"
+					type: "item"
+				}
+				{
+					id: "0E3D15DF3DFC8600"
+					item: "minecraft:prismarine_crystals"
+					type: "item"
+				}
+			]
+			title: "Prismarina"			x: -2.0d
+			y: -3.5d
+		}
+	]
+	title: "Encantador"}
